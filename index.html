@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Weather Lookup</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="main">
+        <h1>Weather Lookup</h1>
+        <p class="subtitle">
+            Type a city name to fetch current temperature, humidity, and conditions.
+        </p>
+
+        <div class="card">
+            <label>City</label>
+
+            <div class="input-group">
+                <input type="text" id="city" placeholder="e.g., Mumbai">
+                <button id="getWeather">Get Weather</button>
+            </div>
+
+            <p class="example">
+                Examples: Mumbai, London, Tokyo, Delhi
+            </p>
+
+            <div class="result">
+                <p id="temp"></p>
+                <p id="humidity"></p>
+                <p id="condition"></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- jQuery CDN -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="app.js"></script>
+
+</body>
+</html>
